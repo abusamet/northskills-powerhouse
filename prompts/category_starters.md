@@ -1,0 +1,15 @@
+# Category starter prompts
+
+- Coding: "Use coding-python-debug: reproduce first, then fix the root cause."
+- Research: "Use research-competitor-analysis-compare: table with sources."
+- Design: "Use design-landing-page-critique: hierarchy, contrast, consistency."
+- Productivity: "Use productivity-weekly-review-review: close my open loops."
+- Automation: "Use automation-webhook-workflows-design: triggers + error paths."
+- Content: "Use content-creation-reels-and-shorts-hook: ten hooks, pick one."
+- F-Commerce: "Use business-fcommerce-cod-operations-audit: where does money leak?"
+- Data: "Use data-spreadsheet-analysis-analyze: answer with evidence."
+- Security: "Use security-phishing-defense-check: verify this message safely."
+- Marketing: "Use marketing-facebook-ads-analyze: read beyond vanity metrics."
+- Education: "Use education-exam-prep-plan: plan around my exam date."
+- Operations: "Use operations-project-management-plan: milestones and owners."
+- Finance: "Use finance-cash-flow-forecast: best and worst case, assumptions shown."
