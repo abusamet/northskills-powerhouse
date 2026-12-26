@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "northskills-powerhouse"
+version = "0.1.0"
+description = "2,800+ original, safety-reviewed agent skills for Muse and compatible AI agents: registry, search, validator, installer, dashboard."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["agent-skills", "muse", "ai-agents", "skills-library", "prompt-library", "automation"]
+
+[project.scripts]
+northskills = "northskills_powerhouse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
